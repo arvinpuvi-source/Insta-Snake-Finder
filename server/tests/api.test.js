@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import request from 'supertest';
-import { createApp } from '../src/app.js';
+import { createApp } from '../src/createApp.js';
 import { closeDatabase, initDatabase, resetLocalStore } from '../src/db/repository.js';
 
 let app;
@@ -37,10 +37,11 @@ test('Guest demo and ephemeral JSON upload work without auth', async () => {
 });
 
 test('Full owner flow: register, add accounts, upload 2 snapshots, compare, whitelist, and export CSV', async () => {
+  const testEmail = `snakehunter-${Date.now()}@example.com`;
   // 1. Register user
   const regRes = await request(app).post('/api/auth/register').send({
     name: 'Test User',
-    email: 'snakehunter@example.com',
+    email: testEmail,
     password: 'Password123!',
   });
   assert.equal(regRes.status, 201);

@@ -1,6 +1,6 @@
 
 import { env } from './config/env.js';
-import { createApp } from './app.js';
+import { createApp } from './createApp.js';
 import { closeDatabase } from './db/repository.js';
 
 const app = createApp();
