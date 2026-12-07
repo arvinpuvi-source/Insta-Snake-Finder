@@ -1,4 +1,5 @@
 const TOKEN_KEY = 'isf_token';
+const API_BASE_URL = import.meta.env.VITE_API_URL || '';
 
 export function getStoredToken() {
   return localStorage.getItem(TOKEN_KEY);
@@ -24,7 +25,7 @@ async function request(path, options = {}) {
     headers.set('Content-Type', 'application/json');
   }
 
-  const res = await fetch(`/api${path}`, {
+  const res = await fetch(`${API_BASE_URL}/api${path}`, {
     ...options,
     headers,
   });
@@ -88,7 +89,7 @@ export const api = {
   // Export download helper
   downloadExport: async (snapshotId, format = 'csv') => {
     const token = getStoredToken();
-    const res = await fetch(`/api/snapshots/${snapshotId}/export?format=${format}`, {
+    const res = await fetch(`${API_BASE_URL}/api/snapshots/${snapshotId}/export?format=${format}`, {
       headers: token ? { Authorization: `Bearer ${token}` } : {},
     });
     if (!res.ok) {
