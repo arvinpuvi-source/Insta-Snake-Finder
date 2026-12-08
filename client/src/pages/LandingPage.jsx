@@ -9,6 +9,7 @@ import {
   Users,
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext.jsx';
+import { DeveloperProfile } from '../components/DeveloperProfile.jsx';
 
 export function LandingPage() {
   const { isAuthenticated } = useAuth();
@@ -119,6 +120,7 @@ export function LandingPage() {
           </div>
         </div>
       </section>
+      <DeveloperProfile />
     </div>
   );
 }

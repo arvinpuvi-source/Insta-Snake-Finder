@@ -732,3 +732,382 @@ textarea {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* ========================================
+   DEVELOPER PROFILE SECTION
+======================================== */
+
+.developer-section {
+  padding: 65px 24px 75px;
+  margin-top: 45px;
+}
+
+.developer-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.developer-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.developer-eyebrow {
+  display: inline-block;
+  color: var(--emerald);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+.developer-heading h2 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin: 0;
+  letter-spacing: -1.5px;
+}
+
+.developer-heading h2 span {
+  color: var(--emerald);
+}
+
+.developer-card {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 30px;
+  border: 1px solid var(--border-strong);
+  border-radius: 22px;
+  background: linear-gradient(
+    135deg,
+    rgba(34, 197, 94, 0.07),
+    rgba(18, 28, 25, 0.96)
+  );
+  transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.developer-card:hover {
+  border-color: var(--emerald);
+  transform: translateY(-4px);
+}
+
+
+.developer-photo {
+  flex: 0 0 190px;
+  width: 190px;
+  height: 230px;
+  padding: 8px;
+  box-sizing: border-box;
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid var(--border-strong);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.developer-photo img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 8px;
+}
+
+
+.developer-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.developer-label {
+  color: var(--emerald);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.developer-info h3 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  margin: 10px 0;
+  letter-spacing: -0.5px;
+}
+
+.developer-info p {
+  color: var(--text-muted);
+  line-height: 1.8;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.developer-socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.developer-socials a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+  color: var(--text);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.developer-socials a:hover {
+  color: var(--emerald);
+  border-color: var(--emerald);
+  background: rgba(34, 197, 94, 0.07);
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 600px) {
+  .developer-section {
+    padding: 45px 16px 55px;
+    margin-top: 25px;
+  }
+
+  .developer-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 24px 18px;
+    gap: 22px;
+  }
+
+  
+.developer-photo {
+  flex: 0 0 120px;
+  width: 120px;
+  height: 140px;
+}
+
+
+  .developer-socials {
+    justify-content: center;
+  }
+}
+
+/* Developer profile compact full-width layout */
+
+.developer-section {
+  margin-top: 15px;
+  padding: 25px 24px 20px;
+}
+
+.developer-container {
+  max-width: none;
+  width: 100%;
+}
+
+.developer-heading {
+  margin-bottom: 18px;
+}
+
+.developer-card {
+  width: 100%;
+  max-width: none;
+  padding: 18px 24px;
+  gap: 25px;
+}
+
+.developer-photo {
+  flex: 0 0 125px;
+  height: 145px;
+}
+
+.developer-info h3 {
+  margin: 6px 0;
+}
+
+.developer-socials {
+  margin-top: 14px;
+}
+
+/* Extra compact developer profile */
+
+.developer-section {
+  margin-top: 8px;
+  padding: 15px 24px 12px;
+}
+
+.developer-heading {
+  margin-bottom: 12px;
+}
+
+.developer-heading h2 {
+  font-size: 1.8rem;
+}
+
+.developer-card {
+  padding: 12px 20px;
+  gap: 20px;
+  border-radius: 14px;
+}
+
+.developer-photo {
+  flex: 0 0 90px;
+  height: 100px;
+  border-radius: 10px;
+}
+
+.developer-label {
+  font-size: 0.65rem;
+}
+
+.developer-info h3 {
+  font-size: 1.25rem;
+  margin: 4px 0;
+}
+
+.developer-info p {
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.developer-socials {
+  margin-top: 9px;
+  gap: 8px;
+}
+
+.developer-socials a {
+  padding: 7px 10px;
+  font-size: 0.78rem;
+}
+
+
+/* Reduce spacing inside developer card on mobile */
+
+@media (max-width: 600px) {
+  .developer-card {
+    gap: 8px;
+  }
+
+  .developer-photo {
+    margin-bottom: 0;
+  }
+}
+
+
+/* Developer profile section */
+
+.developer-section {
+  margin-top: 8px;
+  padding: 15px 24px 12px;
+}
+
+.developer-container {
+  width: 100%;
+  max-width: none;
+}
+
+.developer-heading {
+  margin-bottom: 12px;
+}
+
+/* Main card - Desktop */
+
+.developer-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  padding: 12px 20px;
+  border: 1px solid var(--border-strong);
+  border-radius: 14px;
+  background: linear-gradient(
+    135deg,
+    rgba(34, 197, 94, 0.07),
+    rgba(18, 28, 25, 0.96)
+  );
+}
+
+/* Photo border */
+
+.developer-photo {
+  flex: 0 0 90px;
+  width: 90px;
+  height: 100px;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+}
+
+.developer-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+/* Developer information */
+
+.developer-info h3 {
+  font-size: 1.25rem;
+  margin: 4px 0;
+}
+
+.developer-info p {
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.developer-socials {
+  display: flex;
+  gap: 8px;
+  margin-top: 9px;
+}
+
+.developer-socials a {
+  padding: 7px 10px;
+  font-size: 0.78rem;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+  .developer-section {
+    padding: 15px 16px 20px;
+  }
+
+  .developer-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+    padding: 20px 18px;
+  }
+
+  .developer-photo {
+    flex: 0 0 100px;
+    width: 90px;
+    height: 100px;
+    margin: 0 auto;
+  }
+
+  .developer-info {
+    width: 100%;
+  }
+
+  .developer-socials {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+
